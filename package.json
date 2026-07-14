@@ -1,7 +1,7 @@
 {
   "name": "azure-search-client",
   "description": "Client for Azure Search",
-  "version": "3.1.6",
+  "version": "3.1.5-lineaje-01",
   "main": "dist/index.js",
   "typings": "dist/index.d.ts",
   "scripts": {
@@ -9,14 +9,20 @@
     "watch": "tsc -w"
   },
   "repository": {
-    "url": "https://github.com/ctstone/azure-search-client",
-    "type": "git"
+    "type": "git",
+    "url": "https://github.com/lineaje-labs-gos/ctstone-azure-search-client"
   },
   "keywords": [
     "azure search"
   ],
   "author": "chstone@microsoft.com",
   "license": "MIT",
+  "contributors": [
+    {
+      "name": "Lineaje DepFixer",
+      "email": "221268890+Lineaje-DepFixer@users.noreply.github.com"
+    }
+  ],
   "dependencies": {
     "@types/superagent": "^3.8.5",
     "azure-search-types": "^1.0.10",
